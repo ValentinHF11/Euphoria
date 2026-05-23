@@ -70,6 +70,7 @@
         android:padding="12dp"
         android:background="@color/bg_app">
 
+        <!-- Fila 1 -->
         <Button android:id="@+id/btnAC"
             style="@style/BtnFuncion"
             android:text="AC"
@@ -77,9 +78,11 @@
             android:layout_columnWeight="1" android:layout_rowWeight="1"
             android:layout_margin="5dp"/>
 
-        <Button android:id="@+id/btnSigno"
+        <!-- BOTÓN BORRAR — elimina el último dígito -->
+        <Button android:id="@+id/btnBorrar"
             style="@style/BtnFuncion"
-            android:text="+/-"
+            android:text="⌫"
+            android:textSize="22sp"
             android:layout_row="0" android:layout_column="1"
             android:layout_columnWeight="1" android:layout_rowWeight="1"
             android:layout_margin="5dp"/>
@@ -98,6 +101,7 @@
             android:layout_columnWeight="1" android:layout_rowWeight="1"
             android:layout_margin="5dp"/>
 
+        <!-- Fila 2 -->
         <Button android:id="@+id/btn7"
             style="@style/BtnNumero"
             android:text="7"
@@ -126,6 +130,7 @@
             android:layout_columnWeight="1" android:layout_rowWeight="1"
             android:layout_margin="5dp"/>
 
+        <!-- Fila 3 -->
         <Button android:id="@+id/btn4"
             style="@style/BtnNumero"
             android:text="4"
@@ -154,6 +159,7 @@
             android:layout_columnWeight="1" android:layout_rowWeight="1"
             android:layout_margin="5dp"/>
 
+        <!-- Fila 4 -->
         <Button android:id="@+id/btn1"
             style="@style/BtnNumero"
             android:text="1"
@@ -182,6 +188,7 @@
             android:layout_columnWeight="1" android:layout_rowWeight="1"
             android:layout_margin="5dp"/>
 
+        <!-- Fila 5 -->
         <Button android:id="@+id/btn0"
             style="@style/BtnNumero"
             android:text="0"
