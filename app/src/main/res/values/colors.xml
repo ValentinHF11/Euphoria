@@ -1,5 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Fondos -->
+    <color name="bg_app">#FFF0F8FF</color>
+    <color name="bg_display">#FFFFFFFF</color>
+    <color name="divider">#FFFCE4F0</color>
+
+    <!-- Textos -->
+    <color name="text_primary">#FF9C4D8F</color>
+    <color name="text_muted">#FFCE9FBF</color>
+
+    <!-- Botones numéricos -->
+    <color name="btn_num_bg">#FFF8E8F5</color>
+
+    <!-- Botones función (AC, +/-, %) -->
+    <color name="btn_fn_bg">#FFEEDDF7</color>
+    <color name="btn_fn_text">#FFB06DB5</color>
+
+    <!-- Botones operadores -->
+    <color name="op_bg">#FFFCE4F0</color>
+    <color name="op_bg_activo">#FFDF8EC8</color>
+    <color name="op_normal">#FFD06AB5</color>
+    <color name="op_activo">#FFB85AA8</color>
+
+    <!-- Botón igual -->
+    <color name="btn_eq_bg">#FFFAAFD7</color>
+    <color name="btn_eq_text">#FF8C3080</color>
+
+    <!-- Colores del sistema -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>
