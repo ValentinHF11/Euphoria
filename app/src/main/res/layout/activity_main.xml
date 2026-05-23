@@ -24,10 +24,10 @@
             android:layout_height="wrap_content"
             android:text="✿ EUPHORIA ✿"
             android:textColor="@color/text_muted"
-            android:textSize="10sp"
+            android:textSize="30sp"
             android:letterSpacing="0.3"
             android:fontFamily="monospace"
-            android:layout_marginBottom="16dp"/>
+            android:layout_marginBottom="2dp"/>
 
         <TextView
             android:id="@+id/tvExpression"
@@ -35,7 +35,7 @@
             android:layout_height="wrap_content"
             android:gravity="end"
             android:textColor="@color/text_muted"
-            android:textSize="15sp"
+            android:textSize="35sp"
             android:fontFamily="monospace"
             android:singleLine="true"
             android:ellipsize="start"
